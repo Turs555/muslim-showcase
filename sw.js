@@ -1,9 +1,9 @@
-const CACHE_NAME = 'muslim-showcase-B65pFAFF';
+const CACHE_NAME = 'muslim-showcase-j9wvu9w4';
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./assets/index-DtSa5I6q.css",
-  "./assets/index-B65pFAFF.js"
+  "./assets/index-j9wvu9w4.js"
 ];
 
 self.addEventListener('install', (event) => {
